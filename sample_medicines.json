@@ -1,0 +1,29 @@
+{
+  "refill_within_days": 7,
+  "medicines": [
+    {
+      "name": "Metformin",
+      "dose": "500 mg",
+      "times": ["08:00", "20:00"],
+      "pills_remaining": 20,
+      "pills_per_dose": 1,
+      "notes": "With food"
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5 mg",
+      "times": ["09:00"],
+      "pills_remaining": 5,
+      "pills_per_dose": 1,
+      "notes": "Blood pressure"
+    },
+    {
+      "name": "Vitamin D",
+      "dose": "1000 IU",
+      "times": ["09:00"],
+      "pills_remaining": 40,
+      "pills_per_dose": 1,
+      "notes": ""
+    }
+  ]
+}
